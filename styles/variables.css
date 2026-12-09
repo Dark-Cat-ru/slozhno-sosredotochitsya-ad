@@ -4,7 +4,7 @@
 */
 
 :root {
-  --main-font: 'IBM Plex mono';
+  --main-font: 'IBM Plex Mono', monospace;
   --screen-width: 1024px;
 
   --header-font-size: 157px;
