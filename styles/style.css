@@ -536,7 +536,7 @@
     bottom: 15px;
   }
   .rect2 {
-    top: 575px;
+    top: 577px;
     left: 10px;
   }
   .header__description {
@@ -620,6 +620,9 @@
     align-self: stretch;
     height: 314px;
   }
+  .section2_card_content {
+    top: 10px;
+  }
 
   .main_section3 {
     top: 139.3px;
@@ -635,7 +638,12 @@
   .section3_content {
     width: 355px;
     align-items: center;
-    gap: 10px;
+    gap: 0;
+  }
+  .section3_content_card {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 33px auto;
   }
 
   .main_section4 {
@@ -668,7 +676,7 @@
   }
 
   .footer {
-    top: 215px;
+    top: 210px;
     --footer-height: 668px;
   }
   .footer_text {
@@ -680,5 +688,6 @@
   }
   .r2 {
     top: 0;
+    bottom: 25px;
   }
 }
