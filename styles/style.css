@@ -575,7 +575,7 @@
     --main_section1-height: 949px;
     padding-left: 10px;
     padding-right: 10px;
-    top: 50px;
+    top: 40px;
   }
   .section_title {
     --section_title_width: 355px;
@@ -584,6 +584,9 @@
     height: 47px;
   }
   .section1_content {
+    position: relative;
+    top: 10px;
+    gap: 0;
     grid-template-columns: 1fr;
     width: 355px;
     height: 900px;
@@ -596,6 +599,9 @@
     position: relative;
     top: 10px;
     height: 431px;
+  }
+  .section_content_card_content {
+    top: 0;
   }
   
   .main_section2 {
@@ -616,7 +622,7 @@
   }
 
   .main_section3 {
-    top: 151px;
+    top: 139.3px;
     grid-template-columns: 1fr;
     grid-template-rows: 80px 1657px;
     --main_section3-height: 1737px;
@@ -643,7 +649,8 @@
   }
   .section4_content {
     height: auto;
-    gap: 10px;
+    gap: 8px;
+    top: 10px;
     aspect-ratio: auto;
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: repeat(5, auto);
@@ -658,12 +665,10 @@
     width: 100%;
     height: auto;
     min-width: 0;
-    object-fit: contain;
-    aspect-ratio: auto;
   }
 
   .footer {
-    top: 240px;
+    top: 215px;
     --footer-height: 668px;
   }
   .footer_text {
