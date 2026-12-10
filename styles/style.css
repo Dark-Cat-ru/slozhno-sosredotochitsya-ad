@@ -271,7 +271,7 @@
 .section3_content {
   width: 649px;
   display: grid;
-  gap: 20px;
+  gap: 30px;
 }
 
 .section3_content_card_title {
@@ -492,13 +492,11 @@
   }
   .section3_content {
     width: 472px;
-    gap: 30px;
   }
-  
 
   .main_section4 {
     --main_section4-height: 823px;
-    top: 281px;
+    top: 304px;
   }
   .section4_title {
     --section4_title_width: 728px;
@@ -507,7 +505,7 @@
 
   .footer {
     --footer-height: 1024px;
-    top: 339px;
+    top: 362px;
   }
   .footer_text {
     left: 189px;
@@ -535,6 +533,7 @@
   }
   .res {
     left: 304px;
+    bottom: 15px;
   }
   .rect2 {
     top: 575px;
@@ -581,9 +580,8 @@
   .section_title {
     --section_title_width: 355px;
   }
-  .section_content_card_title {
-    height: auto;
-    min-height: 23px;
+  .section3_content_title {
+    height: 47px;
   }
   .section1_content {
     grid-template-columns: 1fr;
@@ -631,10 +629,11 @@
   .section3_content {
     width: 355px;
     align-items: center;
+    gap: 10px;
   }
 
   .main_section4 {
-    top: 180px;
+    top: 192px;
     --main_section4-height: 1400px;
     padding-left: 10px;
     padding-right: 10px;
@@ -643,9 +642,11 @@
     --section4_title_width: 355px;
   }
   .section4_content {
-    width: 355px;
-    grid-template-columns: 1fr;
-    grid-template-rows: repeat(5, 255px);
+    height: auto;
+    gap: 10px;
+    aspect-ratio: auto;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: repeat(5, auto);
     grid-template-areas: 
     "img1"
     "img2"
@@ -653,9 +654,16 @@
     "img4"
     "img5";
   }
+  .section4_content img {
+    width: 100%;
+    height: auto;
+    min-width: 0;
+    object-fit: contain;
+    aspect-ratio: auto;
+  }
 
   .footer {
-    top: 200px;
+    top: 240px;
     --footer-height: 668px;
   }
   .footer_text {
