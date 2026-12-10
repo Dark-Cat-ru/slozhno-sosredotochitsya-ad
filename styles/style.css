@@ -616,6 +616,8 @@
     grid-template-rows: repeat(3, 1fr);
   }
   .section2_content_card {
+    display: grid;
+    grid-template-rows: 33px auto;
     width: 355px;
     align-self: stretch;
     height: 314px;
@@ -638,7 +640,7 @@
   .section3_content {
     width: 355px;
     align-items: center;
-    gap: 0;
+    gap: 10px;
   }
   .section3_content_card {
     display: grid;
@@ -676,7 +678,7 @@
   }
 
   .footer {
-    top: 210px;
+    top: 222.5px;
     --footer-height: 668px;
   }
   .footer_text {
@@ -687,7 +689,6 @@
     left: 340px;
   }
   .r2 {
-    top: 0;
-    bottom: 25px;
+    top: 12.5px;
   }
 }
