@@ -1,11 +1,12 @@
 name: Tests
+ Check failure on line 1 in .github/workflows/tests.yml
 
 on:
   push:
     branches:
-      - ''
+      - '*'
     tags:
-      - ''
+      - '*'
 
 jobs:
   tests:
